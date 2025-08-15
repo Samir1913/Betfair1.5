@@ -1,0 +1,26 @@
+api_football:
+  api_key: "11adb050cbf5ac71a092ec3674e30559"
+
+betfair:
+  username: "magar9567@gmail.com"
+  password: "Sap19yoG13"
+  app_key: "rIWeGKo1GKnPKCsQ"  # 1.0 delay test app key ok for testing
+  certs:C:/betfair2/certs # if using cert login, path to cert folder
+
+email:
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  username: "magar9567@gmail.com"
+  password: "bdvp kpth tskp cxcl"
+  from_addr: "magar9567@gmail.com"
+  to_addrs: ["sawmeraw.thapa@gmail.com"]
+
+settings:
+  countries: ["England","France","Germany","Italy","Spain","Portugal"]
+  min_minute: 31               # elapsed strictly > 30 -> start at 31
+  max_minute: 70               # cashout at >70 (we treat >=71 as beyond)
+  stake: 0.5                  # stake in currency units
+  max_price: 4.5               # don't back at price > this (safety)
+  poll_seconds: 7              # how often to poll API-Football for updated match time/score
+  market_check_retry: 3
+  market_check_delay: 2
